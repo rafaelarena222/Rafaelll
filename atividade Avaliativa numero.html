@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stttyle.css">
+</head>
+<body>
+    <h1>Verificação do numero</h1>
+    <input type="text" id = "numero">
+    <button onclick="enviar()">enviar</button>
+    <script>
+        function enviar() {
+        let n1 = Number(document.getElementById("numero").value);
+        if(n1>0) {
+            alert("positivo")
+        }
+        else {
+            alert("Não é positivo")
+        }
+        if(n1>4) {
+            alert("numero excelente")
+        }
+        if(n1==0) {
+            alert("nem positivo nem negativo")
+        }
+        }
+    </script>
+</body>
+</html>
